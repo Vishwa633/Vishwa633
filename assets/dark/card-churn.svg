@@ -1,0 +1,39 @@
+<svg width="100%" height="230" viewBox="0 0 580 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1626" />
+      <stop offset="100%" stop-color="#040b14" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="578" height="228" rx="14" fill="url(#cardBg)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" />
+  <rect x="1" y="1" width="578" height="4" rx="2" fill="url(#accent)" fill-opacity="0.9" />
+
+  <rect x="24" y="24" width="126" height="24" rx="12" fill="#083344" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1" />
+  <text x="87" y="40" text-anchor="middle" fill="#67e8f9" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Machine Learning</text>
+
+  <text x="24" y="82" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">📊 ChurnGuard AI</text>
+
+  <text x="24" y="110" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13.5">Telecom customer churn prediction system. Built the ML</text>
+  <text x="24" y="129" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13.5">model, prediction API, and interactive dashboards.</text>
+
+  <text x="24" y="160" fill="#38bdf8" font-family="Consolas, monospace" font-size="11.5">Prepare features → Estimate churn → Prioritise accounts</text>
+
+  <rect x="24" y="182" width="88" height="24" rx="6" fill="#0f172a" stroke="#1e293b" />
+  <text x="68" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Scikit-Learn</text>
+
+  <rect x="120" y="182" width="70" height="24" rx="6" fill="#0f172a" stroke="#1e293b" />
+  <text x="155" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">FastAPI</text>
+
+  <rect x="198" y="182" width="60" height="24" rx="6" fill="#0f172a" stroke="#1e293b" />
+  <text x="228" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">React</text>
+
+  <rect x="266" y="182" width="76" height="24" rx="6" fill="#0f172a" stroke="#1e293b" />
+  <text x="304" y="198" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Streamlit</text>
+
+  <text x="554" y="198" text-anchor="end" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">View Code →</text>
+</svg>
