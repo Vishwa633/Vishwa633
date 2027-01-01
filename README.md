@@ -28,7 +28,7 @@
 <h2 align="center">Featured Projects</h2>
 
 <div align="center">
-  <a href="https://github.com/Vishwa633">
+  <a href="https://github.com/Vishwa633/smart-solar-installation-grid-compliance-platform">
     <img src="./assets/dark/card-solar.svg" width="49%" alt="Smart Solar & Grid Compliance" />
   </a>
   <a href="https://github.com/Vishwa633/Telecom-Customer-Churn-Prediction-System">
